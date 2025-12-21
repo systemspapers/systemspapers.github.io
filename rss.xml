@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss
+    version="2.0"
+    xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Systems Papers</title>
+    <link>https:&#x2F;&#x2F;systemspapers.net</link>
+    <description>Audio versions of open-access computer science research papers from top conferences</description>
+    <language>en-us</language>
+    <atom:link href="https:&#x2F;&#x2F;systemspapers.net&#x2F;rss.xml" rel="self" type="application/rss+xml"/>
+    <podcast:guid>09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0</podcast:guid>
+
+    
+    <itunes:author>Systems Papers</itunes:author>
+    <itunes:summary>Audio versions of open-access computer science research papers from top conferences</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>Systems Papers</itunes:name>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    
+    <itunes:category text="Science"/>
+    
+    <itunes:category text="Technology"/>
+    
+    
+    <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+    <podcast:image
+        href="https://systemspapers.net/images/podcast_cover.png"
+        aspect-ratio="1/1"
+        />
+    <image>
+      <url>https://systemspapers.net/images/podcast_cover.png</url>
+      <title>Systems Papers</title>
+      <link>https:&#x2F;&#x2F;systemspapers.net</link>
+    </image>
+    
+
+    
+    
+    
+    <item>
+      <title>CHERIoT RTOS: An OS for Fine-Grained Memory-Safe Compartments on Low-Cost Embedded Devices.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-cheriot-rtos-an-os-for-fine-grained-memory-safe-compartments-on-low-cost-embedded-devices/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764844</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764844.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>CHERIoT RTOS: An OS for Fine-Grained Memory-Safe Compartments on Low-Cost Embedded Devices.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "CHERIoT RTOS: An OS for Fine-Grained Memory-Safe Compartments on Low-Cost Embedded Devices.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>Demeter: A Scalable and Elastic Tiered Memory Solution for Virtualized Cloud via Guest Delegation.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-demeter-a-scalable-and-elastic-tiered-memory-solution-for-virtualized-cloud-via-guest-delegation/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764801</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764801.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>Demeter: A Scalable and Elastic Tiered Memory Solution for Virtualized Cloud via Guest Delegation.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "Demeter: A Scalable and Elastic Tiered Memory Solution for Virtualized Cloud via Guest Delegation.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>Device-Assisted Live Migration of RDMA Devices.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-device-assisted-live-migration-of-rdma-devices/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764795</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764795.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>Device-Assisted Live Migration of RDMA Devices.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "Device-Assisted Live Migration of RDMA Devices.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>μFork: Supporting POSIX fork Within a Single-Address-Space OS.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-fork-supporting-posix-fork-within-a-single-address-space-os/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764809</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764809.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>μFork: Supporting POSIX fork Within a Single-Address-Space OS.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "μFork: Supporting POSIX fork Within a Single-Address-Space OS.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>LithOS: An Operating System for Efficient Machine Learning on GPUs.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-lithos-an-operating-system-for-efficient-machine-learning-on-gpus/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764818</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764818.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>LithOS: An Operating System for Efficient Machine Learning on GPUs.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "LithOS: An Operating System for Efficient Machine Learning on GPUs.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>Oasis: Pooling PCIe Devices Over CXL to Boost Utilization.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-oasis-pooling-pcie-devices-over-cxl-to-boost-utilization/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764812</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764812.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>Oasis: Pooling PCIe Devices Over CXL to Boost Utilization.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "Oasis: Pooling PCIe Devices Over CXL to Boost Utilization.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>Proto: A Guided Journey through Modern OS Construction.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-proto-a-guided-journey-through-modern-os-construction/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764811</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764811.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>Proto: A Guided Journey through Modern OS Construction.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "Proto: A Guided Journey through Modern OS Construction.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>Robust LLM Training Infrastructure at ByteDance.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-robust-llm-training-infrastructure-at-bytedance/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764838</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764838.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>Robust LLM Training Infrastructure at ByteDance.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "Robust LLM Training Infrastructure at ByteDance.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>Sailor: Automating Distributed Training over Dynamic, Heterogeneous, and Geo-distributed Clusters.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-sailor-automating-distributed-training-over-dynamic-heterogeneous-and-geo-distributed-clusters/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764839</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764839.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>Sailor: Automating Distributed Training over Dynamic, Heterogeneous, and Geo-distributed Clusters.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "Sailor: Automating Distributed Training over Dynamic, Heterogeneous, and Geo-distributed Clusters.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>Spirit: Fair Allocation of Interdependent Resources in Remote Memory Systems.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-spirit-fair-allocation-of-interdependent-resources-in-remote-memory-systems/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764805</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764805.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>Spirit: Fair Allocation of Interdependent Resources in Remote Memory Systems.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "Spirit: Fair Allocation of Interdependent Resources in Remote Memory Systems.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>The Design and Implementation of a Virtual Firmware Monitor.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-the-design-and-implementation-of-a-virtual-firmware-monitor/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764826</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764826.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>The Design and Implementation of a Virtual Firmware Monitor.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "The Design and Implementation of a Virtual Firmware Monitor.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    <item>
+      <title>Tock: From Research To Securing 10 Million Computers.</title>
+      <link>https://systemspapers.net/papers/sosp-2025-tock-from-research-to-securing-10-million-computers/</link>
+      <description>SOSP 2025</description>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09b5a6f5-946d-5a4b-8fd4-3b807e7c7de0-10.1145-3731569.3764828</guid>
+      <podcast:season name="SOSP 2025">1</podcast:season>
+      <podcast:license>CC-BY-4.0</podcast:license>
+
+      
+      
+      <enclosure url="https:&#x2F;&#x2F;systemspapers.net&#x2F;audio&#x2F;SOSP&#x2F;2025&#x2F;10.1145-3731569.3764828.mp3" type="audio/mpeg"/>
+
+      
+      <itunes:title>Tock: From Research To Securing 10 Million Computers.</itunes:title>
+      <itunes:author>Systems Papers</itunes:author>
+      <itunes:summary>Audio version of the SOSP 2025 paper: "Tock: From Research To Securing 10 Million Computers.".</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      
+      <itunes:image href="https://systemspapers.net/images/podcast_cover.png"/>
+      
+    </item>
+    
+    
+    
+    
+  </channel>
+</rss>
